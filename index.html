@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <section class="step1">
+      <div>
+        <h1>Weight Loss Consultation Form</h1>
+        <h2>Your journey begins here—let us guide the way!</h2>
+        <p>
+          To provide the best care, we’ll ask you a few questions to assess your
+          eligibility and customise your treatment plan to suit your needs.
+        </p>
+        <p>
+          Rest assured, all your responses will be handled with the utmost
+          privacy and confidentiality, ensuring a safe and personalised
+          experience.
+        </p>
+      </div>
+    </section>
+
+    <section class="step2">
+      <div >
+        <h1>Customer Journey Outline</h1>
+        <p class="intro">
+          Once you’ve completed this form, our expert team will carefully review
+          your responses and assess whether you’re a suitable candidate for the
+          weight loss injections we offer. Based on the information you provide,
+          we will design a personalised treatment plan specifically tailored to
+          support your health and help you achieve your weight loss goals.
+        </p>
+        <h3>Here’s what happens next:</h3>
+
+        <div class="step">
+          <div class="step-number">1</div>
+          <div class="step-content">
+            <h4>Initial evaluation and eligibility check</h4>
+            <p>
+              Our team will assess the information you’ve provided to ensure
+              that you’re eligible for the weight loss injections. This process
+              involves evaluating your current health status and previous
+              medical history to ensure the offered treatment aligns with your
+              specific needs.
+            </p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-number">2</div>
+          <div class="step-content">
+            <h4>Personalised treatment plan</h4>
+            <p>
+              If you meet the eligibility criteria, our team will create a
+              customised plan. This will include appropriate medication and
+              dosage recommendations based on your needs to ensure the treatment
+              is safe and effective and helps you achieve your desired outcome.
+            </p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-number">3</div>
+          <div class="step-content">
+            <h4>Ongoing support</h4>
+            <p>
+              We’ll be with you every step of the way and our team will
+              regularly monitor your progress. If you have any questions or need
+              changes to your plan, we're just a message or call away. Our team
+              is committed to helping you stay motivated, informed, and on track
+              throughout your journey.
+            </p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-number">4</div>
+          <div class="step-content">
+            <h4>Consent</h4>
+          </div>
+        </div>
+
+        <a href="#" class="btn">Continue</a>
+      </div>
+    </section>
+
+    <section>
+      <h1>Patient Information</h1>
+      <form class="form-container">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Name of Patient*</label>
+            <select id="name" required>
+              <option>Select an option...</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address*</label>
+            <select id="email" required>
+              <option>Select an option...</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="contact">Contact Number*</label>
+            <select id="contact" required>
+              <option>Select an option...</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="dob">Date of Birth*</label>
+            <select id="dob" required>
+              <option>Select an option...</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="age">Age*</label>
+            <select id="age" required>
+              <option>Select an option...</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>What sex were you assigned at birth?*</label>
+            <div class="radio-group">
+              <input type="radio" id="male" name="sex" checked />
+              <label for="male">Male</label>
+              <input type="radio" id="female" name="sex" />
+              <label for="female">Female</label>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="nhs">NHS Number</label>
+            <input type="text" id="nhs" placeholder="Enter NHS Number" />
+          </div>
+          <div class="form-group">
+            <label>Are you registered with a GP practice in the UK?*</label>
+            <div class="radio-group">
+              <input type="radio" id="gp-yes" name="gp" checked />
+              <label for="gp-yes">Yes</label>
+              <input type="radio" id="gp-no" name="gp" />
+              <label for="gp-no">No</label>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group" style="flex: 1">
+            <label for="gp-details">GP Details</label>
+            <textarea id="gp-details"></textarea>
+          </div>
+          <div class="form-group" style="flex: 1">
+            <label for="address">Address</label>
+            <textarea id="address"></textarea>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="postcode">Postcode</label>
+            <input type="text" id="postcode" placeholder="Enter Postcode" />
+          </div>
+        </div>
+
+        <div class="form-footer">
+          <label
+            >Do you give permission to access your Summary Care Records for this
+            consultation?*</label
+          >
+          <div class="radio-group">
+            <input type="radio" id="scr-yes" name="scr" checked />
+            <label for="scr-yes">Yes</label>
+            <input type="radio" id="scr-no" name="scr" />
+            <label for="scr-no">No</label>
+          </div>
+        </div>
+
+        <a href="#" class="btn">Continue</a>
+      </form>
+    </section>
+
+    <section>
+      <h1>Medical Questionnaire</h1>
+      <form class="form-container">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Do you have any allergies?</label>
+            <div class="radio-group">
+              <input type="radio" id="allergy-yes" name="allergy" />
+              <label for="allergy-yes">Yes</label>
+              <input type="radio" id="allergy-no" name="allergy" checked />
+              <label for="allergy-no">No</label>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Do you have epilepsy?</label>
+            <div class="radio-group">
+              <input type="radio" id="epilepsy-yes" name="epilepsy" />
+              <label for="epilepsy-yes">Yes</label>
+              <input type="radio" id="epilepsy-no" name="epilepsy" checked />
+              <label for="epilepsy-no">No</label>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Have you ever had a severe allergic reaction?</label>
+            <div class="radio-group">
+              <input type="radio" id="reaction-yes" name="reaction" />
+              <label for="reaction-yes">Yes</label>
+              <input type="radio" id="reaction-no" name="reaction" checked />
+              <label for="reaction-no">No</label>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>Do you have a neurological condition?</label>
+            <div class="radio-group">
+              <input type="radio" id="neuro-yes" name="neuro" />
+              <label for="neuro-yes">Yes</label>
+              <input type="radio" id="neuro-no" name="neuro" checked />
+              <label for="neuro-no">No</label>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Do you have kidney or liver problems?</label>
+            <div class="radio-group">
+              <input type="radio" id="kidney-yes" name="kidney" />
+              <label for="kidney-yes">Yes</label>
+              <input type="radio" id="kidney-no" name="kidney" checked />
+              <label for="kidney-no">No</label>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Do you feel unwell or have a temperature today?</label>
+            <div class="radio-group">
+              <input type="radio" id="temp-yes" name="temp" />
+              <label for="temp-yes">Yes</label>
+              <input type="radio" id="temp-no" name="temp" checked />
+              <label for="temp-no">No</label>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label
+              >Do you have any heart problems, or previous heart surgery?</label
+            >
+            <div class="radio-group">
+              <input type="radio" id="heart-yes" name="heart" />
+              <label for="heart-yes">Yes</label>
+              <input type="radio" id="heart-no" name="heart" checked />
+              <label for="heart-no">No</label>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Do you have diabetes?</label>
+            <div class="radio-group">
+              <input type="radio" id="diabetes-yes" name="diabetes" />
+              <label for="diabetes-yes">Yes</label>
+              <input type="radio" id="diabetes-no" name="diabetes" checked />
+              <label for="diabetes-no">No</label>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Do you have asthma or lung problems?</label>
+            <div class="radio-group">
+              <input type="radio" id="asthma-yes" name="asthma" />
+              <label for="asthma-yes">Yes</label>
+              <input type="radio" id="asthma-no" name="asthma" checked />
+              <label for="asthma-no">No</label>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>Are you pregnant or breast feeding?</label>
+            <div class="radio-group">
+              <input type="radio" id="preg-yes" name="preg" />
+              <label for="preg-yes">Yes</label>
+              <input type="radio" id="preg-no" name="preg" checked />
+              <label for="preg-no">No</label>
+            </div>
+          </div>
+          <div class="form-group">
+            <label
+              >Do you have problems with depression, anxiety or other mental
+              health problems?</label
+            >
+            <div class="radio-group">
+              <input type="radio" id="mental-yes" name="mental" />
+              <label for="mental-yes">Yes</label>
+              <input type="radio" id="mental-no" name="mental" checked />
+              <label for="mental-no">No</label>
+            </div>
+          </div>
+          <div class="form-group">
+            <label
+              >Do you have a low immune system or take medication that can
+              affect your immune system? (e.g. treatment for cancer)</label
+            >
+            <div class="radio-group">
+              <input type="radio" id="immune-yes" name="immune" />
+              <label for="immune-yes">Yes</label>
+              <input type="radio" id="immune-no" name="immune" checked />
+              <label for="immune-no">No</label>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-group" style="flex: 1">
+          <label
+            >If you have answered ‘YES’ to any of the questions above, please
+            give details:</label
+          >
+          <textarea></textarea>
+        </div>
+
+        <div class="form-group" style="flex: 1">
+          <label>Medical history:</label>
+          <textarea></textarea>
+        </div>
+
+        <div class="form-group" style="flex: 1">
+          <label
+            >Current medications prescribed by a doctor or bought over the
+            counter from a pharmacy:</label
+          >
+          <textarea></textarea>
+        </div>
+
+        <a href="#" class="btn">Continue</a>
+      </form>
+    </section>
+
+    <section>
+      <h1>BMI Verification</h1>
+      <form class="form-container">
+        <div class="form-group">
+          <label for="consultation"
+            >To ensure safe and appropriate treatment, we need to verify your
+            BMI.<br />
+            Select consultation type</label
+          >
+          <select id="consultation" required>
+            <option value="">Select an option...</option>
+            <option value="initial">Initial Consultation</option>
+            <option value="followup">Follow-up Consultation</option>
+          </select>
+        </div>
+
+        <div class="form-group upload-box">
+          <label>Upload Image</label>
+          <div class="upload-area">
+            <span>📤 Upload Image</span>
+            <input type="file" accept="image/*" />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <p style="font-weight: bold; color: #00796b; margin-top: 20px">
+            Please upload a full-length photo of yourself that meets these
+            requirements:
+          </p>
+          <ul
+            style="
+              font-size: 14px;
+              color: #333;
+              line-height: 1.6;
+              margin-left: 20px;
+            "
+          >
+            <li>Full-length view (head to feet)</li>
+            <li>Clear and well-lit photo</li>
+            <li>Should not be blurry</li>
+            <li>Your photo only</li>
+            <li>Wear form-fitted clothing</li>
+            <li>Avoid loose or baggy clothes</li>
+            <li>Hold a piece of paper with today’s date handwritten</li>
+          </ul>
+        </div>
+
+        <div class="form-group upload-box">
+          <label>Upload Image</label>
+          <div class="upload-area">
+            <span>📤 Upload Image</span>
+            <input type="file" accept="image/*" />
+          </div>
+        </div>
+
+        <a href="#" class="btn">Continue</a>
+      </form>
+    </section>
+    <section>
+      <form class="form-container" style="text-align: center">
+        <div
+          class="form-group"
+          style="
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 20px;
+          "
+        >
+          <input type="checkbox" id="consent" required />
+          <label
+            for="consent"
+            style="
+              color: #00796b;
+              font-size: 15px;
+              font-weight: 500;
+              max-width: 600px;
+              text-align: left;
+            "
+          >
+            I have answered the questions above accurately, and received
+            information about my treatment. I consent to treatment being given.
+          </label>
+        </div>
+
+        <button type="submit" class="btn">Submit</button>
+      </form>
+    </section>
+  </body>
+</html>
